@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: student-results
+  name: my-app
 spec:
   replicas: 2
   selector:
@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: results-container
-        image: your-dockerhub-username/student-results:latest
+        image: manisha7674/my-app:latest
         ports:
         - containerPort: 80
 ---
